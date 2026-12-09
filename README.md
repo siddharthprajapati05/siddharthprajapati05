@@ -37,8 +37,7 @@
 </tr>
 </table>
 
-<details>
-<summary><b>01 / About Me — full introduction</b></summary>
+## 01 / About Me — full introduction
 
 I'm an **AI/ML enthusiast and full-stack developer** who loves taking an idea all the way from a trained model to a working product.
 
@@ -48,10 +47,7 @@ I'm an **AI/ML enthusiast and full-stack developer** who loves taking an idea al
 - I care about **measuring results**, so I build evaluation pipelines that compare baseline vs improved models
 - Fun fact: I enjoy debugging more than coding. It feels like solving a mystery.
 
-</details>
-
-<details>
-<summary><b>02 / Skills — complete technology stack and core concepts</b></summary>
+## 02 / Skills — complete technology stack and core concepts
 
 ### Languages
 
@@ -85,10 +81,7 @@ I'm an **AI/ML enthusiast and full-stack developer** who loves taking an idea al
 
 `LLM Fine-Tuning` `LoRA / PEFT` `Quantization` `RAG` `Vector Search` `Hybrid Retrieval (BM25 + FAISS)` `NLP` `Computer Vision` `Prompt Engineering` `Data Structures & Algorithms` `OOP` `DBMS` `Operating Systems` `Computer Networks`
 
-</details>
-
-<details>
-<summary><b>03 / Let's Connect</b></summary>
+## 03 / Let's Connect
 
 I'm open to collaborating on **AI/ML projects, LLM fine-tuning, RAG systems and full-stack apps**.
 
@@ -101,8 +94,6 @@ I'm open to collaborating on **AI/ML projects, LLM fine-tuning, RAG systems and 
 [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-111111?style=flat-square&logo=geeksforgeeks&logoColor=ffffff)](https://www.geeksforgeeks.org/profile/siddharthvisi)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-111111?style=flat-square&logo=huggingface&logoColor=ffffff)](https://huggingface.co/YOUR_USERNAME)
 </div>
-
-</details>
 
 <div align="center">
   <img src="assets/footer.svg" width="100%" alt="End of profile" />
