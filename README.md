@@ -4,19 +4,32 @@
 </div>
 
 <div align="center">
+
   <a href="https://sidd-portfolio-omega.vercel.app/">
-    <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+    <img height="45" src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
   </a>
-</div>
 
-<div align="center">
+  <br/><br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=ffffff)](https://www.linkedin.com/in/siddharth-prajapati-716457283/)
-[![Email](https://img.shields.io/badge/Email-111111?style=flat-square&logo=gmail&logoColor=ffffff)](mailto:sidp2021@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-111111?style=flat-square&logo=leetcode&logoColor=ffffff)](https://leetcode.com/u/Siddharth_Prajapati/)
-[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-111111?style=flat-square&logo=geeksforgeeks&logoColor=ffffff)](https://www.geeksforgeeks.org/profile/siddharthvisi)
-[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-111111?style=flat-square&logo=huggingface&logoColor=ffffff)](https://huggingface.co/YOUR_USERNAME)
-![Profile Views](https://komarev.com/ghpvc/?username=siddharthprajapati05&label=Profile+Views&color=333333&style=flat-square)
+  <a href="https://www.linkedin.com/in/siddharth-prajapati-716457283/">
+    <img height="35" src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=ffffff"/>
+  </a>
+  <a href="mailto:sidp2021@gmail.com">
+    <img height="35" src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=ffffff"/>
+  </a>
+  <a href="https://leetcode.com/u/Siddharth_Prajapati/">
+    <img height="35" src="https://img.shields.io/badge/LeetCode-111111?style=for-the-badge&logo=leetcode&logoColor=ffffff"/>
+  </a>
+  <a href="https://www.geeksforgeeks.org/profile/siddharthvisi">
+    <img height="35" src="https://img.shields.io/badge/GeeksforGeeks-111111?style=for-the-badge&logo=geeksforgeeks&logoColor=ffffff"/>
+  </a>
+  <a href="https://huggingface.co/YOUR_USERNAME">
+    <img height="35" src="https://img.shields.io/badge/Hugging%20Face-111111?style=for-the-badge&logo=huggingface&logoColor=ffffff"/>
+  </a>
+
+  <br/><br/>
+
+  <img height="30" src="https://komarev.com/ghpvc/?username=siddharthprajapati05&label=Profile+Views&color=333333&style=for-the-badge"/>
 
 </div>
 
