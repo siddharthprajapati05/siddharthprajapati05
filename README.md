@@ -4,42 +4,19 @@
 </div>
 
 <div align="center">
-
   <a href="https://sidd-portfolio-omega.vercel.app/">
-    <img src="https://api.iconify.design/simple-icons/vercel.svg?color=%23ffffff" width="30" height="30" alt=""/>
-    <b>EXPLORE MY PORTFOLIO</b>
+    <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
   </a>
+</div>
 
-  <br/><br/>
+<div align="center">
 
-  <a href="https://www.linkedin.com/in/siddharth-prajapati-716457283/">
-    <img src="https://api.iconify.design/mdi/linkedin.svg?color=%23ffffff" width="28" height="28" alt=""/>
-    LinkedIn
-  </a>
-  &nbsp;
-  <a href="mailto:sidp2021@gmail.com">
-    <img src="https://api.iconify.design/simple-icons/gmail.svg?color=%23ffffff" width="28" height="28" alt=""/>
-    Email
-  </a>
-  &nbsp;
-  <a href="https://leetcode.com/u/Siddharth_Prajapati/">
-    <img src="https://api.iconify.design/simple-icons/leetcode.svg?color=%23ffffff" width="28" height="28" alt=""/>
-    LeetCode
-  </a>
-  &nbsp;
-  <a href="https://www.geeksforgeeks.org/profile/siddharthvisi">
-    <img src="https://api.iconify.design/simple-icons/geeksforgeeks.svg?color=%23ffffff" width="28" height="28" alt=""/>
-    GeeksforGeeks
-  </a>
-  &nbsp;
-  <a href="https://huggingface.co/YOUR_USERNAME">
-    <img src="https://api.iconify.design/simple-icons/huggingface.svg?color=%23ffffff" width="28" height="28" alt=""/>
-    Hugging Face
-  </a>
-
-  <br/><br/>
-
-  <img src="https://komarev.com/ghpvc/?username=siddharthprajapati05&label=Profile+Views&color=333333&style=flat-square"/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=ffffff)](https://www.linkedin.com/in/siddharth-prajapati-716457283/)
+[![Email](https://img.shields.io/badge/Email-111111?style=flat-square&logo=gmail&logoColor=ffffff)](mailto:sidp2021@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-111111?style=flat-square&logo=leetcode&logoColor=ffffff)](https://leetcode.com/u/Siddharth_Prajapati/)
+[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-111111?style=flat-square&logo=geeksforgeeks&logoColor=ffffff)](https://www.geeksforgeeks.org/profile/siddharthvisi)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-111111?style=flat-square&logo=huggingface&logoColor=ffffff)](https://huggingface.co/YOUR_USERNAME)
+![Profile Views](https://komarev.com/ghpvc/?username=siddharthprajapati05&label=Profile+Views&color=333333&style=flat-square)
 
 </div>
 <div align="center">
