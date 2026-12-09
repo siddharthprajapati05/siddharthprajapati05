@@ -4,6 +4,12 @@
 </div>
 
 <div align="center">
+  <a href="https://sidd-portfolio-omega.vercel.app/">
+    <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+</div>
+
+<div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=ffffff)](https://www.linkedin.com/in/siddharth-prajapati-716457283/)
 [![Email](https://img.shields.io/badge/Email-111111?style=flat-square&logo=gmail&logoColor=ffffff)](mailto:sidp2021@gmail.com)
