@@ -1,26 +1,27 @@
 {
-  "repos": 28,
-  "followers": 4,
-  "following": 4,
+  "repos": 31,
+  "followers": 5,
+  "following": 5,
   "stars": 0,
   "prs": 0,
   "issues": 0,
-  "commits": 143,
-  "total": 229,
+  "commits": 152,
+  "total": 241,
   "langs": {
     "EJS": 5757,
-    "JavaScript": 51998,
-    "CSS": 65715,
-    "Python": 2755120,
+    "JavaScript": 215959,
+    "CSS": 92712,
+    "Python": 2762130,
     "Jupyter Notebook": 1705290,
-    "HTML": 30852,
+    "HTML": 42800,
     "TypeScript": 799554,
     "PLpgSQL": 4582,
     "Dockerfile": 2214,
     "Mako": 594,
-    "Shell": 170
+    "Shell": 170,
+    "Java": 15536
   },
-  "streak": 2,
+  "streak": 3,
   "best": 10,
   "days": [
     [
@@ -1493,7 +1494,11 @@
     ],
     [
       "2026-12-09",
-      20
+      29
+    ],
+    [
+      "2026-12-10",
+      3
     ]
   ]
 }
