@@ -4,7 +4,7 @@
 </div>
 
 <div align="center">
-  <a href="https://sidd-portfolio-omega.vercel.app/">
+  <a href="https://siddharth-prajapati.vercel.app/">
     <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
   </a>
 </div>
